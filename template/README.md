@@ -245,7 +245,7 @@ any context gap.
 If the user asks to set up the handoff system and `.handoff/` does not exist:
 
 1. Create the `.handoff/` directory in the project root
-2. Create `README.md` containing this COMPLETE protocol text (all 11 rules,
+2. Create `README.md` containing this COMPLETE protocol text (all rules,
    all templates, all format specifications — the full document)
 3. Create `PROMPTS.md` containing the standard UHP quick-reference card
 4. Scan the entire codebase and auto-generate `PROJECT_BIBLE.md` containing:
@@ -260,9 +260,18 @@ If the user asks to set up the handoff system and `.handoff/` does not exist:
    - How to deploy (if deployment config exists)
    THE BIBLE SHOULD AIM TO STAY UNDER 300 LINES. Be comprehensive but
    concise. Focus on information that changes behavior, not trivia.
-5. Create starter `ACTIVE_SESSION.md` and `SESSION_LOG.md`
+5. Create starter `ACTIVE_SESSION.md` and `SESSION_LOG.md` — each must
+   include the embedded AI instruction block at the top (see templates)
 6. Apply Git protection (Rule 7)
-7. Confirm: "Handoff system activated."
+7. **SETUP VERIFICATION** — Confirm the system is correct by checking:
+   - [ ] All 5 files exist in `.handoff/`
+   - [ ] `README.md` contains the full protocol (not a summary)
+   - [ ] `PROJECT_BIBLE.md` has real content (not just placeholder)
+   - [ ] `ACTIVE_SESSION.md` has embedded AI instructions in HTML comment
+   - [ ] `SESSION_LOG.md` has embedded AI instructions in HTML comment
+   - [ ] `.gitignore` contains `!.handoff/`
+   If any check fails, fix it immediately.
+8. Confirm: "UHP activated. All 6 verification checks passed."
 
 ## RULE 10 — OFFLINE FALLBACK
 
@@ -310,6 +319,23 @@ You MUST immediately:
 
 This rule exists so the user can correct a misbehaving AI mid-session
 without starting over.
+
+## RULE 13 — CHECKPOINT SAVE
+
+When the user says any of these (case-insensitive):
+- "save progress"
+- "checkpoint"
+- "save"
+
+Immediately update `ACTIVE_SESSION.md` with everything done so far in this
+session. Do NOT append to SESSION_LOG.md (that only happens on full handoff).
+Do NOT modify PROJECT_BIBLE.md unless structural changes happened.
+
+This is a lightweight mid-session save — like a quicksave in a video game.
+The user is NOT leaving. They just want a safety checkpoint in case the
+session dies unexpectedly.
+
+After saving, confirm: "Checkpoint saved to ACTIVE_SESSION.md."
 
 ---
 

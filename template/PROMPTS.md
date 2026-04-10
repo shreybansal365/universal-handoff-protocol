@@ -5,11 +5,22 @@ Save this in Apple Notes. This is the only thing you ever need.
 
 ## When Leaving Any AI
 
-Say this:
+Say:
 
     rate limits dying, prepare for handoff
 
-Wait for it to confirm with a verification receipt. Then switch.
+Wait for the verification receipt. Then switch.
+
+---
+
+## When You Want to Save Progress Without Leaving
+
+Say:
+
+    checkpoint
+
+The AI will save your current progress to the handoff files.
+Like a quicksave — you're not leaving, just creating a safety net.
 
 ---
 
@@ -38,9 +49,9 @@ Paste this:
     or reinterpret them. Place them in a .handoff/ directory in the project
     root. Then scan THIS project's codebase and generate a fresh
     PROJECT_BIBLE.md, ACTIVE_SESSION.md, and SESSION_LOG.md specific to
-    this project. Add !.handoff/ to .gitignore if needed. IMPORTANT:
-    Throughout this session, silently update .handoff/ACTIVE_SESSION.md
-    after every significant change you make.
+    this project. Add !.handoff/ to .gitignore if needed. Run the setup
+    verification checklist. IMPORTANT: Throughout this session, silently
+    update .handoff/ACTIVE_SESSION.md after every significant change.
 
 ---
 
@@ -55,6 +66,14 @@ Paste this:
 
 ---
 
-That's it. Works on any AI, any project, any device, forever.
+## Quick Reference (All Keywords)
+
+| Say This | What Happens |
+|---|---|
+| `rate limits dying, prepare for handoff` | Full save + ready to switch |
+| `checkpoint` or `save` | Quick save without leaving |
+| `follow the protocol` | Snap AI back on track |
+
+---
 
 GitHub repo: https://github.com/shreybansal365/universal-handoff-protocol
