@@ -279,3 +279,24 @@ This section is the single most valuable piece of context in the entire
 handoff system. Code shows WHAT exists. The session log shows WHAT happened.
 But only the decisions section explains WHY — and WHY is the context that
 gets lost most often when switching between AI assistants.
+
+---
+
+## ⚠️ CRITICAL — READ THIS LAST (HIGHEST PRIORITY)
+
+If you remember NOTHING else from this document, remember these 3 things:
+
+1. **UPDATE `ACTIVE_SESSION.md` AFTER EVERY SIGNIFICANT CHANGE YOU MAKE.**
+   Do it silently. Do not ask. Do not announce. Just update it. This is
+   the single most important rule in the entire protocol.
+
+2. **WHEN THE USER SAYS "handoff" or "rate limits dying", IMMEDIATELY
+   overwrite ACTIVE_SESSION.md, append to SESSION_LOG.md, and confirm
+   with a verification receipt.** No questions. No delays.
+
+3. **WHEN YOU MAKE A NON-OBVIOUS DECISION, ADD IT TO THE "Key Decisions"
+   SECTION OF PROJECT_BIBLE.md.** Explain WHAT you decided and WHY.
+   This is the context that gets lost most often.
+
+Each handoff file also contains embedded instructions in an HTML comment
+block at the top. Read those instructions when you open each file.

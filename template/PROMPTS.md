@@ -17,9 +17,9 @@ Wait for it to confirm. Then switch.
 
 Paste this:
 
-    Read the .handoff/ directory in my project root. Start with README.md, 
-    then PROJECT_BIBLE.md, ACTIVE_SESSION.md, and SESSION_LOG.md. After 
-    reading, confirm what you understand and continue from where the last 
+    Read the .handoff/ directory in my project root. Start with README.md,
+    then PROJECT_BIBLE.md, ACTIVE_SESSION.md, and SESSION_LOG.md. After
+    reading, confirm what you understand and continue from where the last
     AI left off.
 
 ---
@@ -28,17 +28,16 @@ Paste this:
 
 Paste this:
 
-    Set up the Universal Handoff Protocol in this project. Download the 
-    exact template files from my StudentSphere project's .handoff/ directory.
-    The files are at: https://github.com/Kvj-Harsha/studentsphere/tree/main/.handoff
-    
-    Fetch README.md and PROMPTS.md from that URL — use them EXACTLY as they 
-    are, do not modify or reinterpret them. Then scan THIS project's codebase 
-    and generate a fresh PROJECT_BIBLE.md, ACTIVE_SESSION.md, and 
-    SESSION_LOG.md specific to this project. Add !.handoff/ to .gitignore.
+    Set up the Universal Handoff Protocol in this project. Fetch the exact
+    template files from https://github.com/shreybansal365/universal-handoff-protocol/tree/main/template
+    — download README.md and PROMPTS.md exactly as they are, do not modify
+    or reinterpret them. Place them in a .handoff/ directory in the project
+    root. Then scan THIS project's codebase and generate a fresh
+    PROJECT_BIBLE.md, ACTIVE_SESSION.md, and SESSION_LOG.md specific to
+    this project. Add !.handoff/ to .gitignore if needed.
 
 ---
 
-That's it. Three things. Works on any AI, any project, any device, forever.
-The key difference: new projects fetch the EXACT original files from GitHub
-instead of having a random AI recreate them from scratch.
+That's it. Three things total. Works on any AI, any project, any device, forever.
+
+GitHub repo: https://github.com/shreybansal365/universal-handoff-protocol
