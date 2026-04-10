@@ -162,12 +162,26 @@ to read the handoff files:
      file structure map. Note any new or missing directories.
    - Check if files mentioned in the last 2 session log entries exist.
    If mismatches are found, silently correct PROJECT_BIBLE.md.
-6. If `PROJECT_BIBLE.md` contains the placeholder `[AI: Auto-generate]`,
+6. **FRESHNESS CHECK:** Look at the timestamp in ACTIVE_SESSION.md. If it
+   is more than 48 hours old, warn the user: "The last handoff was [N] days
+   ago. The codebase may have changed since then. I'll do an integrity
+   check." Then perform a thorough (not just spot-check) comparison of the
+   Bible against the actual codebase.
+7. If `PROJECT_BIBLE.md` contains the placeholder `[AI: Auto-generate]`,
    scan the entire codebase and generate a comprehensive Bible (see Rule 9
    for what it must contain)
-7. Confirm your understanding to the user in 2-3 concise sentences.
-   Mention: what the project is, the current state, and what you'll work on
-8. Immediately begin working on tasks listed in ACTIVE_SESSION.md,
+8. **VALIDATION PROOF:** Confirm your understanding by replying with:
+   ```
+   UHP loaded. Here's what I know:
+   - Project: [name and one-line description]
+   - State: [current state from ACTIVE_SESSION.md]
+   - Next task: [priority 1 from ACTIVE_SESSION.md]
+   - Sessions so far: [number from SESSION_LOG.md]
+   - Last AI: [model name from ACTIVE_SESSION.md timestamp]
+   Ready to continue.
+   ```
+   This proves to the user that you actually read and understood the files.
+9. Immediately begin working on tasks listed in ACTIVE_SESSION.md,
    starting with priority 1, unless the user specifies a different task
 
 ## RULE 4 — DESIGN FIDELITY
@@ -279,6 +293,23 @@ This section is the single most valuable piece of context in the entire
 handoff system. Code shows WHAT exists. The session log shows WHAT happened.
 But only the decisions section explains WHY — and WHY is the context that
 gets lost most often when switching between AI assistants.
+
+## RULE 12 — MID-SESSION CORRECTION
+
+If the user says any of the following:
+- "follow the protocol"
+- "re-read handoff"
+- "you're not following UHP"
+
+You MUST immediately:
+1. Re-read `.handoff/README.md` (this file) — especially the CRITICAL section
+2. Re-read `.handoff/ACTIVE_SESSION.md` — check if you've been updating it
+3. If you have NOT been updating ACTIVE_SESSION.md during this session, do
+   so immediately with everything you've done so far
+4. Confirm: "Protocol re-engaged. I'll keep handoff files updated."
+
+This rule exists so the user can correct a misbehaving AI mid-session
+without starting over.
 
 ---
 
